@@ -3,23 +3,7 @@ import { useState } from 'react';
 
 function Calculator() {
     const[input , setInput]=useState();
-    function Add(){
-        const result = setInput(Number(input+=input));
-
-        }
-    function subStract(){
-            const result =setInput(Number(input-=input));
-
-        }
-    function multiply(){
-            const result=setInput(Number(input*=input));
-
-        }
-    function division()
-        {
-            const result=setInput(Number(input/=input));
-
-        }
+   
   return (
     <div className='container'>
        <input 
